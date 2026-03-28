@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pomodoro Study Timer</title>
+  <link rel="stylesheet" href="pomodesign.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- sidebar for tasks -->
+  <div class="sidebar">
+    <h2>Tasks</h2>
+
+    <div class="task-input">
+      <input id="taskInput" placeholder="Add a task..." />
+      <button onclick="addTask()">+</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="clear-task">
+      <button onclick="clearTask()">Clear Tasks</button>
+    </div>
+  </div>
+
+  <!-- main timer area -->
+  <div class="main">
+    <h1 id="mode">Pomodoro Study Timer</h1>
+
+    
+    <div class="control-break">
+      <button onclick="pomodoro()">Pomodoro</button>
+      <button onclick="shortBreak()">Short Break</button>
+      <button onclick="longBreak()">Long Break</button>
+    </div>
+
+  <div class="timer-circle"> 
+      <span class="timer" id="timer">25:00</span>
+  </div>
+
+    <div class="controls">
+      <button onclick="startTimer()">Start</button>
+      <button onclick="pauseTimer()">Pause</button>
+      <button onclick="resetTimer()">Reset</button>
+    </div>
+
+    <div class="pomos">
+      Pomos: <span id="pomos">0</span>
+    </div>
+  </div>
+
+</div>
+
+<script src="pomojavascript.js"></script>
+</body>
+</html>
